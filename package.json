@@ -1,0 +1,54 @@
+{
+  "name": "dsh-boss-apply",
+  "version": "0.1.0",
+  "description": "BOSS直聘实习岗自动投递插件（DeepSeek Harness）：按简历事实卡给岗位打分，达标的自动点「立即沟通」并发送定制招呼语。只发第一条消息，后续由本人接手。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.1 <0.3.0",
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "boss",
+    "boss-zhipin",
+    "job",
+    "job-hunting",
+    "internship",
+    "resume",
+    "playwright"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-name/dsh-boss-apply"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.4",
+    "@deepseek-ai/dsh-llm": ">=0.2.1-rc.1",
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.1",
+    "@deepseek-ai/dsh-system-prompt": ">=0.2.1-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

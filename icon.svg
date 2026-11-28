@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="dsh-boss-apply">
+  <rect width="128" height="128" rx="28" fill="#1F3864"/>
+  <rect x="22" y="26" width="84" height="56" rx="14" fill="#FFFFFF"/>
+  <path d="M44 80 L44 100 L64 80 Z" fill="#FFFFFF"/>
+  <path d="M46 54 L58 66 L84 40" fill="none" stroke="#1F3864" stroke-width="9"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
