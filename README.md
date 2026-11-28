@@ -54,7 +54,7 @@ dsh plugin add dsh-boss-apply
 ### 从源码
 
 ```bash
-git clone https://github.com/your-name/dsh-boss-apply.git
+git clone https://github.com/Cabbage-486/dsh-boss-apply.git
 cd dsh-boss-apply
 npm install                 # 装 playwright
 dsh plugin add link:$PWD    # Windows: dsh plugin add link:%cd%

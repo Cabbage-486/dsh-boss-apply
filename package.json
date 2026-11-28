@@ -33,9 +33,14 @@
     "playwright"
   ],
   "license": "MIT",
+  "author": "Cabbage-486",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-name/dsh-boss-apply"
+    "url": "https://github.com/Cabbage-486/dsh-boss-apply"
+  },
+  "homepage": "https://github.com/Cabbage-486/dsh-boss-apply#readme",
+  "bugs": {
+    "url": "https://github.com/Cabbage-486/dsh-boss-apply/issues"
   },
   "dependencies": {
     "playwright": "^1.62.1"
